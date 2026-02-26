@@ -6,7 +6,11 @@ import { Toaster as Sonner, toast } from "sonner";
 type ToasterProps = React.ComponentProps<typeof Sonner>;
 
 const Toaster = ({ ...props }: ToasterProps) => {
-  const { theme = "system" } = useTheme();
+  const themeContext = useTheme();
+  // Robust check for useTheme because it sometimes fails to return an object in certain mobile browsers/bundling conditions
+  const theme = (themeContext && typeof themeContext === 'object' && 'theme' in themeContext)
+    ? themeContext.theme
+    : "system";
 
   return (
     <Sonner

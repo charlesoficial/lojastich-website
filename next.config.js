@@ -1,20 +1,15 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
     images: {
-        domains: ['images.unsplash.com', 'localhost'],
         remotePatterns: [
             {
                 protocol: 'https',
-                hostname: 'images.unsplash.com',
-                port: '',
-                pathname: '/**',
+                hostname: '**',
             },
             {
                 protocol: 'http',
-                hostname: 'localhost',
-                port: '',
-                pathname: '/**',
-            }
+                hostname: '**',
+            },
         ],
         formats: ['image/avif', 'image/webp'],
     },
