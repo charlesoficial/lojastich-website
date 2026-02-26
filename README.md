@@ -1,73 +1,56 @@
-# Welcome to your Lovable project
+# Loja Stitch - E-commerce de Pelúcias
 
-## Project info
+Este é o repositório da Loja Stitch, um e-commerce moderno e responsivo especializado em pelúcias, acessórios e papelaria temática.
 
-**URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
+## Tecnologias Utilizadas
 
-## How can I edit this code?
+- **Fronend**: Next.js 14, React, Tailwind CSS, Framer Motion
+- **Banco de Dados**: Prisma, SQLite
+- **Estilização**: Shadcn UI, Lucide Icons
+- **Pagamento**: Integração direta com WhatsApp para finalização de pedido
 
-There are several ways of editing your application.
+## Funcionalidades
 
-**Use Lovable**
+- Catálogo completo de produtos com filtros por categoria.
+- Carrinho de compras persistente.
+- Checkout otimizado enviando o pedido direto para o WhatsApp do vendedor.
+- Painel administrativo para gestão de produtos, banners e configurações.
+- Layout 100% responsivo e otimizado para mobile.
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
+## Como Rodar Localmente
 
-Changes made via Lovable will be committed automatically to this repo.
+1. Clone o repositório:
+   ```bash
+   git clone https://github.com/charlesoficial/lojastich-website.git
+   ```
 
-**Use your preferred IDE**
+2. Instale as dependências:
+   ```bash
+   npm install
+   ```
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+3. Configure o arquivo `.env`:
+   ```bash
+   DATABASE_URL="file:./dev.db"
+   JWT_SECRET="sua-chave-secreta"
+   ADMIN_EMAIL="seu-email@admin.com"
+   ADMIN_PASSWORD="sua-senha"
+   ```
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+4. Prepare o banco de dados:
+   ```bash
+   npx prisma generate
+   npx prisma db push
+   npx prisma db seed
+   ```
 
-Follow these steps:
+5. Inicie o servidor de desenvolvimento:
+   ```bash
+   npm run dev
+   ```
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+O site estará disponível em `http://localhost:3000`.
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+## Contato
 
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
-```
-
-**Edit a file directly in GitHub**
-
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
-
-**Use GitHub Codespaces**
-
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
-
-## What technologies are used for this project?
-
-This project is built with:
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+Charles Mendonca - Studio Cibernetic
